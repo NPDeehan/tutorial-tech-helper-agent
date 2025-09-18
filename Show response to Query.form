@@ -1,0 +1,32 @@
+{
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Web Modeler",
+    "version": "db3befa"
+  },
+  "schemaVersion": 19,
+  "id": "show-response-to-query-0peqmbf",
+  "components": [
+    {
+      "text": "=resultOfQuery",
+      "type": "text",
+      "layout": {
+        "row": "Row_098s82x",
+        "columns": null
+      },
+      "id": "Field_0ful3ff"
+    },
+    {
+      "label": "Follow Up Question",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0zkb17s",
+        "columns": null
+      },
+      "id": "Field_0mlvscy",
+      "key": "responseFromUser"
+    }
+  ],
+  "type": "default"
+}
