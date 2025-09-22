@@ -1,0 +1,1 @@
+{"executionPlatform":"Camunda Cloud","executionPlatformVersion":"8.7.0","exporter":{"name":"Camunda Web Modeler","version":"a049c9e"},"schemaVersion":19,"id":"query-asked-0sd9wav","components":[{"label":"Request","type":"textfield","layout":{"row":"Row_1ia10pq","columns":null},"id":"Field_1d76b1a","key":"request"}],"type":"default"}
